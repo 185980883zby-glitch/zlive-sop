@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Z-Live SOP · 对标主播拉片工作台</title>
+<style>
+  :root {
+    --bg: #f4f6fa;
+    --sidebar: #ffffff;
+    --surface: #ffffff;
+    --surface-soft: #f8fafc;
+    --border: #e6ebf2;
+    --border-strong: #d5dde8;
+    --text: #0f172a;
+    --text-2: #475569;
+    --muted: #8b98ab;
+    --orange: #ff6b35;
+    --orange-soft: #fff3ed;
+    --orange-border: #ffd5c2;
+    --blue: #0ea5e9;
+    --blue-soft: #eef8ff;
+    --blue-border: #bae6fd;
+    --amber: #d97706;
+    --amber-soft: #fffbeb;
+    --amber-border: #fde68a;
+    --green: #059669;
+    --green-soft: #ecfdf5;
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
+    --radius: 14px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 264px 1fr;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #d6dde8; border-radius: 99px; }
+  ::-webkit-scrollbar-thumb:hover { background: #b8c4d6; }
+
+  /* Sidebar */
+  aside {
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .brand {
+    padding: 18px 18px 14px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 11px;
+  }
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff6b35 0%, #ffa62b 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 900;
+    font-size: 15px;
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.28);
+    flex-shrink: 0;
+  }
+  .brand h1 { font-size: 16px; font-weight: 800; letter-spacing: -0.2px; }
+  .brand .ver { font-size: 11.5px; color: var(--muted); margin-top: 1px; }
+
+  .nav-scroll {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px 10px 16px;
+  }
+  .nav-group-title {
+    padding: 10px 10px 6px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nav-item {
+    padding: 10px 12px;
+    border-radius: 11px;
+    margin-bottom: 4px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.15s ease;
+  }
+  .nav-item:hover { background: var(--surface-soft); }
+  .nav-item.active-blue {
+    background: var(--blue-soft);
+    border-color: var(--blue-border);
+  }
+  .nav-item .t-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .nav-item.active-blue .t-row { color: #0369a1; }
+  .nav-item .t-meta {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .badge {
+    font-size: 10px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-orange { background: var(--orange-soft); color: var(--orange); }
+  .badge-blue { background: var(--blue-soft); color: #0284c7; }
+  .badge-amber { background: var(--amber-soft); color: var(--amber); }
+  .badge-green { background: var(--green-soft); color: var(--green); }
+
+  /* Main Container */
+  .main-wrap {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    min-width: 0;
+  }
+  .topbar {
+    padding: 14px 24px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-shrink: 0;
+  }
+  .topbar-title { font-size: 16px; font-weight: 800; letter-spacing: -0.2px; }
+  .topbar-sub { font-size: 12px; color: var(--text-2); margin-top: 2px; }
+
+  .toolbar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .btn {
+    background: var(--surface);
+    color: var(--text-2);
+    border: 1px solid var(--border-strong);
+    padding: 6px 12px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--blue); color: var(--text); }
+  .btn.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .btn.hook-btn.active { background: var(--amber); color: #fff; border-color: var(--amber); }
+
+  /* 2-column Studio Grid */
+  .studio-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    min-height: 0;
+  }
+
+  /* Left Stage Pane */
+  .stage-pane {
+    background: #eef2f8;
+    border-right: 1px solid var(--border);
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    overflow-y: auto;
+  }
+
+  video {
+    width: 100%;
+    max-width: 355px;
+    max-height: calc(100vh - 265px);
+    border-radius: 16px;
+    background: #0f172a;
+    box-shadow: var(--shadow-md);
+  }
+
+  .now-card {
+    width: 100%;
+    max-width: 375px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--orange);
+    border-radius: 12px;
+    padding: 13px 15px;
+    box-shadow: var(--shadow-sm);
+  }
+  .now-label { font-size: 11px; color: var(--orange); font-weight: 800; margin-bottom: 4px; }
+  .now-title { font-size: 14px; font-weight: 800; color: var(--text); margin-bottom: 4px; }
+  .now-detail { font-size: 12.5px; color: var(--text-2); line-height: 1.55; }
+
+  /* Right Timeline Pane */
+  .right-pane {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+    background: var(--bg);
+  }
+  .diag-box {
+    padding: 14px 22px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .diag-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .stat-pill {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 12px;
+  }
+  .stat-pill .k { font-size: 11px; color: var(--muted); font-weight: 600; }
+  .stat-pill .v { font-size: 13.5px; font-weight: 800; margin-top: 2px; color: var(--text); }
+  .diag-summary { font-size: 12.5px; color: var(--text-2); line-height: 1.55; }
+
+  .chapter-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 10px 22px;
+    background: var(--surface-soft);
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+    flex-shrink: 0;
+  }
+  .tab {
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 99px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--surface);
+    color: var(--text-2);
+    border: 1px solid var(--border-strong);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .tab:hover { border-color: var(--blue); color: var(--blue); }
+  .tab.active-blue {
+    background: var(--blue);
+    color: #fff;
+    border-color: var(--blue);
+  }
+
+  .timeline-scroll {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 22px 44px;
+  }
+  .chap-group { margin-bottom: 22px; }
+  .chap-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--blue);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+  }
+  .chap-hdr .ct { font-size: 13.5px; font-weight: 800; color: var(--text); }
+  .chap-hdr .cr { font-size: 12px; color: var(--muted); font-family: ui-monospace, Menlo, monospace; font-weight: 600; }
+
+  .node-card {
+    display: grid;
+    grid-template-columns: 78px 1fr;
+    gap: 12px;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.15s ease;
+  }
+  .node-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(14, 165, 233, 0.08);
+  }
+  .node-card.hook {
+    background: var(--amber-soft);
+    border-color: var(--amber-border);
+  }
+  .node-card.playing {
+    border-color: var(--blue);
+    background: var(--blue-soft);
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.22);
+  }
+  .node-time-col {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .node-time {
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 13px;
+    font-weight: 800;
+    color: #0284c7;
+  }
+  .node-card.hook .node-time { color: var(--amber); }
+  .node-title {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .node-card.hook .node-title { color: #b45309; }
+  .node-detail { font-size: 12.2px; color: var(--text-2); line-height: 1.5; }
+
+  /* Comparison View */
+  .compare-view {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px 28px 48px;
+  }
+  .compare-view h2 { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
+  .compare-view .lead { font-size: 13px; color: var(--text-2); margin-bottom: 20px; line-height: 1.6; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 22px;
+  }
+  th, td {
+    padding: 13px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 12.5px;
+    line-height: 1.55;
+    vertical-align: top;
+  }
+  th { background: var(--surface-soft); color: var(--text); font-weight: 800; }
+  tr:hover td { background: #f8fbff; }
+  .takeaway-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .takeaway-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--orange);
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: var(--shadow-sm);
+  }
+  .takeaway-card h3 { font-size: 14px; font-weight: 800; color: var(--text); margin-bottom: 8px; }
+  .takeaway-card p { font-size: 12.5px; color: var(--text-2); line-height: 1.6; }
+
+  .hidden { display: none !important; }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    body {
+      grid-template-columns: 1fr;
+      height: auto;
+      overflow: auto;
+    }
+    aside {
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+    }
+    .studio-grid {
+      grid-template-columns: 1fr;
+    }
+    .stage-pane {
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+    }
+    video {
+      max-height: 60vh;
+    }
+    .diag-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .takeaway-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<aside>
+  <div class="brand">
+    <div class="brand-icon">Z</div>
+    <div>
+      <h1>Z-Live SOP</h1>
+      <div class="ver">对标主播拉片分析工作台</div>
+    </div>
+  </div>
+
+  <div class="nav-scroll">
+    <div class="nav-group-title">
+      <span>🎬 对标主播拉片</span>
+      <span class="badge badge-blue">6位主播</span>
+    </div>
+    <div class="nav-item" id="navCompare" onclick="showCompare()">
+      <div class="t-row">
+        <span>📊 全员 SOP 横向对比</span>
+        <span class="badge badge-amber">总览</span>
+      </div>
+      <div class="t-meta">一眼看清谁有成熟转化 SOP</div>
+    </div>
+    <div id="teacherNav"></div>
+  </div>
+</aside>
+
+<div class="main-wrap">
+  <div class="topbar">
+    <div>
+      <div class="topbar-title" id="topTitle">加载中...</div>
+      <div class="topbar-sub" id="topSub"></div>
+    </div>
+
+    <div class="toolbar hidden" id="playerToolbar">
+      <button class="btn active" id="filterAll" onclick="setFilter('all')">全部节点</button>
+      <button class="btn hook-btn" id="filterHook" onclick="setFilter('hook')">★ 只看转化与暗钩</button>
+      <span style="color:#d5dde8">|</span>
+      <button class="btn speed-btn active" onclick="setSpeed(1, this)">1.0x</button>
+      <button class="btn speed-btn" onclick="setSpeed(1.25, this)">1.25x</button>
+      <button class="btn speed-btn" onclick="setSpeed(1.5, this)">1.5x</button>
+      <button class="btn speed-btn" onclick="setSpeed(2, this)">2.0x</button>
+    </div>
+  </div>
+
+  <!-- TEACHER VIDEO REVIEW -->
+  <div class="studio-grid hidden" id="studioView">
+    <div class="stage-pane">
+      <video id="player" controls playsinline preload="metadata"></video>
+      <div class="now-card">
+        <div class="now-label" id="nowLabel">当前 SOP 注释</div>
+        <div class="now-title" id="nowTitle">点击右侧章节或时间点即可秒跳</div>
+        <div class="now-detail" id="nowDetail">支持秒速拖动与倍速拉片，播放时自动同步高亮。</div>
+      </div>
+    </div>
+    <div class="right-pane">
+      <div class="diag-box">
+        <div class="diag-grid" id="diagStats"></div>
+        <div class="diag-summary" id="diagSummary"></div>
+      </div>
+      <div class="chapter-tabs" id="chapterTabs"></div>
+      <div class="timeline-scroll" id="timelineScroll"></div>
+    </div>
+  </div>
+
+  <!-- COMPARISON DASHBOARD -->
+  <div class="compare-view hidden" id="compareView"></div>
+</div>
+
+<script>
+// 公网视频存储基础地址（GitHub Release 公网直链）
+const VIDEO_BASE_URL = 'https://github.com/185980883zby-glitch/zlive-sop/releases/download/v1.0';
+
+let DATA = { teachers: [], takeaways: [] };
+let currentTeacher = null;
+let currentFilter = 'all';
+let flatNodes = [];
+
+const player = document.getElementById('player');
+
+async function init() {
+  const res = await fetch('./data/teachers_sop.json');
+  DATA = await res.json();
+  renderSidebar();
+  if (DATA.teachers && DATA.teachers.length > 0) {
+    selectTeacher(DATA.teachers[0].id);
+  } else {
+    showCompare();
+  }
+}
+
+function renderSidebar() {
+  const tEl = document.getElementById('teacherNav');
+  tEl.innerHTML = '';
+  (DATA.teachers || []).forEach(t => {
+    const div = document.createElement('div');
+    div.className = 'nav-item';
+    div.id = 'nav-teacher-' + t.id;
+    const bClass = t.hasStrongSop ? 'badge-amber' : (t.badgeType === 'green' ? 'badge-green' : 'badge-blue');
+    div.innerHTML = `
+      <div class="t-row">
+        <span>${t.name.replace('中老年英语-', '').replace('中老年英语', '')}</span>
+        <span class="badge ${bClass}">${t.sopTag}</span>
+      </div>
+      <div class="t-meta">${t.videoCount} 个录播 · ${t.paceShort}</div>
+    `;
+    div.onclick = () => selectTeacher(t.id);
+    tEl.appendChild(div);
+  });
+}
+
+function hideAllViews() {
+  player.pause();
+  document.getElementById('studioView').classList.add('hidden');
+  document.getElementById('playerToolbar').classList.add('hidden');
+  document.getElementById('compareView').classList.add('hidden');
+  document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active-blue'));
+}
+
+function resolveVideoUrl(teacher) {
+  if (teacher.videoUrl) return teacher.videoUrl;
+  if (VIDEO_BASE_URL && teacher.videoFile) {
+    return VIDEO_BASE_URL.replace(/\/$/, '') + '/' + encodeURIComponent(teacher.videoFile);
+  }
+  return teacher.videoFile ? './videos/' + encodeURIComponent(teacher.videoFile) : '';
+}
+
+function selectTeacher(id) {
+  currentTeacher = DATA.teachers.find(t => t.id === id);
+  if (!currentTeacher) return;
+  hideAllViews();
+  document.getElementById('studioView').classList.remove('hidden');
+  document.getElementById('playerToolbar').classList.remove('hidden');
+  document.getElementById('nav-teacher-' + id)?.classList.add('active-blue');
+
+  document.getElementById('topTitle').textContent = '🎬 对标拉片 · ' + currentTeacher.name;
+  document.getElementById('topSub').textContent = '当前视频：' + currentTeacher.videoLabel;
+
+  const mediaUrl = resolveVideoUrl(currentTeacher);
+  if (player.getAttribute('data-src') !== mediaUrl) {
+    player.setAttribute('data-src', mediaUrl);
+    player.src = mediaUrl;
+    player.load();
+  }
+
+  document.getElementById('diagStats').innerHTML = `
+    <div class="stat-pill"><div class="k">SOP 成熟度</div><div class="v">${currentTeacher.sopLevel}</div></div>
+    <div class="stat-pill"><div class="k">单句讲课节奏</div><div class="v">${currentTeacher.paceShort}</div></div>
+    <div class="stat-pill"><div class="k">导课/转化模式</div><div class="v">${currentTeacher.pitchModel}</div></div>
+    <div class="stat-pill"><div class="k">核心亮点</div><div class="v">${currentTeacher.highlight}</div></div>
+  `;
+  document.getElementById('diagSummary').textContent = currentTeacher.summary;
+  renderTeacherTimeline();
+}
+
+function renderTeacherTimeline() {
+  const tabsEl = document.getElementById('chapterTabs');
+  const listEl = document.getElementById('timelineScroll');
+  tabsEl.innerHTML = '';
+  listEl.innerHTML = '';
+  flatNodes = [];
+
+  currentTeacher.chapters.forEach((chap, cIdx) => {
+    const tab = document.createElement('button');
+    tab.className = 'tab' + (cIdx === 0 ? ' active-blue' : '');
+    tab.textContent = `分段${chap.id} (${chap.timeRange.split(' ')[0]})`;
+    tab.onclick = () => {
+      jumpTo(chap.start);
+      document.getElementById('chap-' + chap.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    tabsEl.appendChild(tab);
+
+    const nodes = chap.nodes.filter(n => currentFilter === 'all' || n.isHook);
+    if (!nodes.length) return;
+
+    const grp = document.createElement('div');
+    grp.className = 'chap-group';
+    grp.id = 'chap-' + chap.id;
+
+    const hdr = document.createElement('div');
+    hdr.className = 'chap-hdr';
+    hdr.innerHTML = `<span class="ct">${chap.name}</span><span class="cr">${chap.timeRange}</span>`;
+    hdr.onclick = () => jumpTo(chap.start);
+    grp.appendChild(hdr);
+
+    nodes.forEach(n => {
+      const card = document.createElement('div');
+      card.className = 'node-card' + (n.isHook ? ' hook' : '');
+      card.innerHTML = `
+        <div class="node-time-col"><div class="node-time">${n.timeStr}</div></div>
+        <div>
+          <div class="node-title">${n.title}</div>
+          <div class="node-detail">${n.detail}</div>
+        </div>
+      `;
+      card.onclick = () => jumpTo(n.start);
+      grp.appendChild(card);
+      flatNodes.push({ ...n, el: card, chapIdx: cIdx });
+    });
+    listEl.appendChild(grp);
+  });
+  syncActive();
+}
+
+function showCompare() {
+  hideAllViews();
+  document.getElementById('compareView').classList.remove('hidden');
+  document.getElementById('navCompare').classList.add('active-blue');
+  document.getElementById('topTitle').textContent = '📊 全员 SOP 横向对比分析（6 位主播）';
+  document.getElementById('topSub').textContent = '基于 6 位对标主播实录课件时间轴与语音转写深度拆解';
+
+  const rowsHtml = DATA.teachers.map(t => `
+    <tr style="cursor:pointer" onclick="selectTeacher('${t.id}')">
+      <td><strong>${t.name}</strong><br><span class="badge ${t.hasStrongSop ? 'badge-amber' : 'badge-blue'}">${t.sopTag}</span></td>
+      <td>${t.sopLevel}</td>
+      <td>${t.paceShort}</td>
+      <td>${t.pitchModel}</td>
+      <td>${t.summary}</td>
+    </tr>
+  `).join('');
+
+  const cardsHtml = (DATA.takeaways || []).map(tk => `
+    <div class="takeaway-card">
+      <h3>${tk.title}</h3>
+      <p>${tk.body}</p>
+    </div>
+  `).join('');
+
+  document.getElementById('compareView').innerHTML = `
+    <h2>6 位中老年英语主播 SOP 深度对比（点击任意一行直接拉片）</h2>
+    <div class="lead">6 位对标主播分为明显的两大流派：<b>① 同系机构重转化 SOP 派（Amy / Luna / Cici / 何老师）</b>，采用“30–40分钟跟读铺垫 + 12–19分钟免费领资料进粉丝群”闭环；<b>② 高频纯带读/轻转化派（李老师英语速成 / 中老年英语就这么简单）</b>，节奏更快、靠极高跟读密度和精准纠音拉高评论量。</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:17%">主播名称</th>
+          <th style="width:12%">SOP 成熟度</th>
+          <th style="width:13%">讲课节奏</th>
+          <th style="width:18%">导课/转化模型</th>
+          <th>核心讲课特点与暗钩拆解</th>
+        </tr>
+      </thead>
+      <tbody>${rowsHtml}</tbody>
+    </table>
+    <div class="takeaway-grid">${cardsHtml}</div>
+  `;
+}
+
+function jumpTo(sec) {
+  player.currentTime = sec;
+  player.play().catch(() => {});
+}
+
+function setFilter(mode) {
+  currentFilter = mode;
+  document.getElementById('filterAll').classList.toggle('active', mode === 'all');
+  document.getElementById('filterHook').classList.toggle('active', mode === 'hook');
+  renderTeacherTimeline();
+}
+
+function setSpeed(rate, btn) {
+  player.playbackRate = rate;
+  document.querySelectorAll('.speed-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+function syncActive() {
+  if (!currentTeacher) return;
+  const t = player.currentTime || 0;
+  let active = null;
+  for (const n of flatNodes) {
+    const hit = t >= n.start && t < n.end;
+    n.el.classList.toggle('playing', hit);
+    if (hit) active = n;
+  }
+  const tabs = document.querySelectorAll('#chapterTabs .tab');
+  currentTeacher.chapters.forEach((c, i) => {
+    if (tabs[i]) tabs[i].classList.toggle('active-blue', t >= c.start && t < c.end);
+  });
+  if (active) {
+    document.getElementById('nowLabel').textContent = `当前 SOP 注释（${active.timeStr} – ${active.endStr}）`;
+    document.getElementById('nowTitle').textContent = active.title;
+    document.getElementById('nowDetail').textContent = active.detail;
+  }
+}
+
+player.addEventListener('timeupdate', syncActive);
+init();
+</script>
+</body>
+</html>

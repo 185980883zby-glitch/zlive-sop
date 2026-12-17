@@ -1,0 +1,899 @@
+{
+  "teachers": [
+    {
+      "id": "amy",
+      "name": "中老年英语-Amy老师",
+      "videoCount": 19,
+      "hasStrongSop": true,
+      "sopTag": "重转化标杆SOP",
+      "sopLevel": "★★★★★（最完整）",
+      "paceShort": "2.0–2.5 分钟/句",
+      "pitchModel": "300句资料→进粉丝群→加助理",
+      "highlight": "7步讲法 + 5步丝滑导课",
+      "videoLabel": "Amy老师_1小时完整SOP带注释复盘版.mp4（60:00 精剪带画面注释）",
+      "summary": "同系机构最标准、最丝滑的标杆模板：35句固定循环牌组 + 单句7步精讲（词源联想/直译还原/一拖二拓展/公屏点名纠错）；中段穿插“敲1防机器人保活”“公益私密号求关注+领红包”；末段在 All the best 处用12–18分钟完成“忘词痛点→300句资料免费领→敲‘没’筛新粉→限量40份→进粉丝群点黑卡加助理→敲6核对”完整闭环。",
+      "chapters": [
+        {
+          "id": "01",
+          "name": "分段1：开场破冰与前段高频热场（Welcome back → Wait a moment）",
+          "start": 0,
+          "end": 1184,
+          "timeRange": "00:00 – 19:44",
+          "nodes": [
+            {
+              "start": 0,
+              "end": 34,
+              "timeStr": "00:00",
+              "endStr": "00:34",
+              "title": "【SOP① 开场破冰】热场夸赞 · 消除害羞",
+              "detail": "Welcome back｜先夸学员“超越80%同龄人”，建立学习自信",
+              "isHook": false
+            },
+            {
+              "start": 34,
+              "end": 90,
+              "timeStr": "00:34",
+              "endStr": "01:30",
+              "title": "【SOP① 互动工具教学】手把手教找小话筒",
+              "detail": "引导用左下角小话筒语音转文字跟读，把跟读变成公屏互动数据",
+              "isHook": false
+            },
+            {
+              "start": 90,
+              "end": 128,
+              "timeStr": "01:30",
+              "endStr": "02:08",
+              "title": "【SOP② 一拖二拓展 + 收口】",
+              "detail": "Welcome back → 加 home 变 Welcome back home，齐读切下句",
+              "isHook": false
+            },
+            {
+              "start": 128,
+              "end": 200,
+              "timeStr": "02:08",
+              "endStr": "03:20",
+              "title": "【SOP② 单句7步法示范】I am late（我迟到了）",
+              "detail": "听语音→词源联想(I=爱自己/late=累+特)→直译还原“我是迟到了的”",
+              "isHook": false
+            },
+            {
+              "start": 200,
+              "end": 296,
+              "timeStr": "03:20",
+              "endStr": "04:56",
+              "title": "【SOP② 情景造句 + 点名纠错】I am late",
+              "detail": "结合直播迟到带出 Sorry/Come in｜温柔纠偏“不是like”，鼓励开口",
+              "isHook": false
+            },
+            {
+              "start": 296,
+              "end": 360,
+              "timeStr": "04:56",
+              "endStr": "06:00",
+              "title": "【SOP② 单句精讲 + 公益人设】I'm ready",
+              "detail": "拆解 I'm=I am 缩写｜拒收礼物强调“纯公益直播间”，快速建信任",
+              "isHook": false
+            },
+            {
+              "start": 360,
+              "end": 416,
+              "timeStr": "06:00",
+              "endStr": "06:56",
+              "title": "【SOP② 句型互动拓展】I'm ready",
+              "detail": "一拖二带出 Are you ready / We are ready，拉动公屏齐读",
+              "isHook": false
+            },
+            {
+              "start": 416,
+              "end": 568,
+              "timeStr": "06:56",
+              "endStr": "09:28",
+              "title": "【SOP② 前段高频单句带读】First meeting",
+              "detail": "初次见面｜先听语音→拆音节慢读→公屏点名表扬，每句稳控2-3分钟",
+              "isHook": false
+            },
+            {
+              "start": 568,
+              "end": 712,
+              "timeStr": "09:28",
+              "endStr": "11:52",
+              "title": "【SOP② 前段高频单句带读】Oh my god",
+              "detail": "天啊｜生活高频感叹词，调动轻松情绪，保持直播间节奏感",
+              "isHook": false
+            },
+            {
+              "start": 712,
+              "end": 800,
+              "timeStr": "11:52",
+              "endStr": "13:20",
+              "title": "【SOP② 前段高频单句带读】Let me try",
+              "detail": "让我试试｜鼓励中老年大胆尝试开口，承接前面跟读氛围",
+              "isHook": false
+            },
+            {
+              "start": 800,
+              "end": 888,
+              "timeStr": "13:20",
+              "endStr": "14:48",
+              "title": "【SOP② 前段高频单句带读】Hurry up",
+              "detail": "快点｜两词短句提速，防止观众长时间听课产生疲惫",
+              "isHook": false
+            },
+            {
+              "start": 888,
+              "end": 1016,
+              "timeStr": "14:48",
+              "endStr": "16:56",
+              "title": "【SOP② 前段高频单句带读】Follow me",
+              "detail": "跟我来｜高频互动句，强化“跟着老师一步步学”的陪伴感",
+              "isHook": false
+            },
+            {
+              "start": 1016,
+              "end": 1184,
+              "timeStr": "16:56",
+              "endStr": "19:44",
+              "title": "【SOP② 前段高频单句收口】Wait a moment",
+              "detail": "稍等一下｜前段热场收尾，稳定老粉并承接中段情感共鸣句",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "分段2：中段情感共鸣与连续带读（I see you → You're great）",
+          "start": 1184,
+          "end": 2040,
+          "timeRange": "19:44 – 34:00",
+          "nodes": [
+            {
+              "start": 1184,
+              "end": 1448,
+              "timeStr": "19:44",
+              "endStr": "24:08",
+              "title": "【SOP③ 中段深度精讲】I see you（我懂你）",
+              "detail": "一词多义巧讲：既是“看见你”也是“我懂你”，拉近师生心理距离",
+              "isHook": false
+            },
+            {
+              "start": 1448,
+              "end": 1552,
+              "timeStr": "24:08",
+              "endStr": "25:52",
+              "title": "【SOP③ 中段日常实用句】I feel better",
+              "detail": "我感觉好多了｜贴近中老年关心健康的高频表达，实用性强",
+              "isHook": false
+            },
+            {
+              "start": 1552,
+              "end": 1680,
+              "timeStr": "25:52",
+              "endStr": "28:00",
+              "title": "【SOP③ 温情共鸣句】We are family",
+              "detail": "我们是一家人｜制造直播间“班级归属感”，有效拉高停留时长",
+              "isHook": false
+            },
+            {
+              "start": 1680,
+              "end": 1816,
+              "timeStr": "28:00",
+              "endStr": "30:16",
+              "title": "【SOP③ 情绪安抚句】Don't worry",
+              "detail": "别担心｜结合学英语怕忘词心理安抚学员，为后段导课做铺垫",
+              "isHook": false
+            },
+            {
+              "start": 1816,
+              "end": 2040,
+              "timeStr": "30:16",
+              "endStr": "34:00",
+              "title": "【SOP③ 爱国共鸣 + 夸奖】I'm from China → You're great",
+              "detail": "“我来自中国”激发自豪感，接“你太棒了”夸奖公屏，推高互动热度",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "name": "分段3：后段购物大场景与保活/求关注暗钩（How much → Help me）",
+          "start": 2040,
+          "end": 2710,
+          "timeRange": "34:00 – 45:10",
+          "nodes": [
+            {
+              "start": 2040,
+              "end": 2135,
+              "timeStr": "34:00",
+              "endStr": "35:35",
+              "title": "【SOP④ 购物大场景开启】How much（多少钱）",
+              "detail": "货比三家共鸣切入｜一拖二拓展 How much is this / are they",
+              "isHook": false
+            },
+            {
+              "start": 2135,
+              "end": 2235,
+              "timeStr": "35:35",
+              "endStr": "37:15",
+              "title": "【SOP④ 难词降预期教学】Too expensive（太贵了）",
+              "detail": "100美元玩偶情景带入｜先说“中级词跟不上正常”，拆音节学会给成就感",
+              "isHook": false
+            },
+            {
+              "start": 2235,
+              "end": 2292,
+              "timeStr": "37:15",
+              "endStr": "38:12",
+              "title": "【★SOP暗钩①：防机器人敲1保活★】",
+              "detail": "报北京时间证明真人直播→引导公屏迅速敲1，拉满互动权重防掉人",
+              "isHook": true
+            },
+            {
+              "start": 2292,
+              "end": 2336,
+              "timeStr": "38:12",
+              "endStr": "38:56",
+              "title": "【SOP④ 回到课堂衔接】Too expensive → Cheaper, please",
+              "detail": "无缝切入“太贵了就要讨价还价”，自然引出砍价句 Cheaper, please",
+              "isHook": false
+            },
+            {
+              "start": 2336,
+              "end": 2390,
+              "timeStr": "38:56",
+              "endStr": "39:50",
+              "title": "【★SOP暗钩②：公益私密号求关注 + 领红包★】",
+              "detail": "“搜我名字搜不到，第一次靠缘分，第二次靠关注”+ 提醒领钻石红包",
+              "isHook": true
+            },
+            {
+              "start": 2390,
+              "end": 2470,
+              "timeStr": "39:50",
+              "endStr": "41:10",
+              "title": "【SOP④ 词根巧记法】Cheaper, please（便宜点吧）",
+              "detail": "先读一半 cheap(便宜)，想更便宜加儿化音 er→cheaper，零语法秒懂",
+              "isHook": false
+            },
+            {
+              "start": 2470,
+              "end": 2606,
+              "timeStr": "41:10",
+              "endStr": "43:26",
+              "title": "【SOP④ 购物场景收口】Let me pay（让我来付款）",
+              "detail": "问价→嫌贵→砍价→付款四连击完成，让学员觉得“今天学了全套干货”",
+              "isHook": false
+            },
+            {
+              "start": 2606,
+              "end": 2710,
+              "timeStr": "43:26",
+              "endStr": "45:10",
+              "title": "【SOP④ 应急实用句】Help me（救命/帮帮我）",
+              "detail": "大场景后的高频应急句，保持高注意力，准备切入核心导课转化段",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "04",
+          "name": "分段4：核心导课转化（All the best 切入 → 300句免费资料 → 进粉丝群加微信）",
+          "start": 2710,
+          "end": 3400,
+          "timeRange": "45:10 – 56:40",
+          "nodes": [
+            {
+              "start": 2710,
+              "end": 2738,
+              "timeStr": "45:10",
+              "endStr": "45:38",
+              "title": "【SOP⑤ 导课起手】All the best（万事如意）",
+              "detail": "正常带读祝福语后，顺势接住评论区“学一个忘一个”的真实痛点",
+              "isHook": false
+            },
+            {
+              "start": 2738,
+              "end": 2800,
+              "timeStr": "45:38",
+              "endStr": "46:40",
+              "title": "【★SOP⑤ 导课第1步：痛点共情 + 科学归因★】",
+              "detail": "引导记不住的敲1→归因“没语言环境+记忆力下降”，消除自卑感",
+              "isHook": true
+            },
+            {
+              "start": 2800,
+              "end": 2930,
+              "timeStr": "46:40",
+              "endStr": "48:50",
+              "title": "【★SOP⑤ 导课第2步：亮出价值锚点★】",
+              "detail": "老年大学千元学费学的就是这300句！电子谐音笔记+视频回放零米免费送",
+              "isHook": true
+            },
+            {
+              "start": 2930,
+              "end": 3030,
+              "timeStr": "48:50",
+              "endStr": "50:30",
+              "title": "【★SOP⑤ 导课第3步：敲“没”筛新粉 + 限量40份★】",
+              "detail": "让新同学敲“没”→呼叫助理把下周名额挪到今天放40份，制造紧迫感",
+              "isHook": true
+            },
+            {
+              "start": 3030,
+              "end": 3135,
+              "timeStr": "50:30",
+              "endStr": "52:15",
+              "title": "【★SOP⑤ 导课第4步：手把手教进粉丝群★】",
+              "detail": "合规引导：左上角点关注→点头像→无门槛立即加入粉丝群（不提加微信）",
+              "isHook": true
+            },
+            {
+              "start": 3135,
+              "end": 3270,
+              "timeStr": "52:15",
+              "endStr": "54:30",
+              "title": "【★SOP⑤ 导课第5步：群内点卡片加助理领资料★】",
+              "detail": "细化每一步：滑历史消息→点黑色卡片→打开→添加→务必点“发送”",
+              "isHook": true
+            },
+            {
+              "start": 3270,
+              "end": 3400,
+              "timeStr": "54:30",
+              "endStr": "56:40",
+              "title": "【★SOP⑤ 促单逼单：敲6核对 + 剩余名额倒计时★】",
+              "detail": "加成功的公屏敲6防漏发→播报“已领29份、仅剩11份”，拉升转化率",
+              "isHook": true
+            }
+          ]
+        },
+        {
+          "id": "05",
+          "name": "分段5：导课后拉回课堂与收尾稳场（Of course）",
+          "start": 3400,
+          "end": 3600,
+          "timeRange": "56:40 – 60:00",
+          "nodes": [
+            {
+              "start": 3400,
+              "end": 3520,
+              "timeStr": "56:40",
+              "endStr": "58:40",
+              "title": "【SOP⑥ 导课后重回课堂】Of course（是的，当然）",
+              "detail": "转化完毕立刻恢复教学节奏，稳住在线人数与口碑，避免纯卖货观感",
+              "isHook": false
+            },
+            {
+              "start": 3520,
+              "end": 3600,
+              "timeStr": "58:40",
+              "endStr": "60:00",
+              "title": "【SOP⑥ 收尾稳场与留存】Of course",
+              "detail": "齐读巩固+答疑互动+预告明晚开播，完成整场1小时直播闭环",
+              "isHook": false
+            }
+          ]
+        }
+      ],
+      "videoFile": "amy.mp4"
+    },
+    {
+      "id": "luna",
+      "name": "中老年英语-Luna老师",
+      "videoCount": 27,
+      "hasStrongSop": true,
+      "sopTag": "重转化SOP",
+      "sopLevel": "★★★★★（同系成熟）",
+      "paceShort": "1.4–2.0 分钟/句",
+      "pitchModel": "老年大学6年人设→资料进群",
+      "highlight": "红包融入造句 + 声音互动钩",
+      "videoLabel": "中老年英语-Luna老师_2026-12-13_16-16-02_000.mp4（57:06）",
+      "summary": "与 Amy 属于同一机构 SOP 体系，但节奏稍快（57分钟讲28句+18.6分钟转化）。独创亮点：① 在讲 No sweat 时发宠粉红包，并把“帮老师点关注没流汗→No sweat”无缝编进造句；② 导课前用“耳机好像没声音，听得到敲‘有’”拉满一波公屏互动；③ 亮出“老年大学任职6年老师”人设，用学员课间10分钟忘词故事切入免费资料转化。",
+      "chapters": [
+        {
+          "id": "01",
+          "name": "分段1：前段高频带读与“红包融入造句”暗钩",
+          "start": 0,
+          "end": 735,
+          "timeRange": "00:00 – 12:15",
+          "nodes": [
+            {
+              "start": 0,
+              "end": 95,
+              "timeStr": "00:00",
+              "endStr": "01:35",
+              "title": "【SOP① 连续热场】I like beef → You're great",
+              "detail": "短句快节奏开场，连续夸奖公屏跟读，快速暖场",
+              "isHook": false
+            },
+            {
+              "start": 95,
+              "end": 247,
+              "timeStr": "01:35",
+              "endStr": "04:07",
+              "title": "【★SOP暗钩：发宠粉红包 + 把求关注编进造句★】No sweat",
+              "detail": "发左上角宠粉红包，顺口说“帮老师点关注没流汗→No sweat（小事一桩）”，转化极自然！",
+              "isHook": true
+            },
+            {
+              "start": 247,
+              "end": 487,
+              "timeStr": "04:07",
+              "endStr": "08:07",
+              "title": "【SOP② 温情句+行动句】Stay with you → Start now",
+              "detail": "逐词拆解+手势带动，保持1.5-2分钟/句的稳定节奏",
+              "isHook": false
+            },
+            {
+              "start": 487,
+              "end": 735,
+              "timeStr": "08:07",
+              "endStr": "12:15",
+              "title": "【SOP② 口语高频连讲】What's up → It's nothing → Don't lie → No way",
+              "detail": "一组高共鸣短口语快节奏连讲，防止观众倦怠",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "分段2：中段生活场景与持续留人",
+          "start": 735,
+          "end": 2310,
+          "timeRange": "12:15 – 38:30",
+          "nodes": [
+            {
+              "start": 735,
+              "end": 1200,
+              "timeStr": "12:15",
+              "endStr": "20:00",
+              "title": "【SOP③ 日常出行与祝福】Go out → Don't worry → All the best",
+              "detail": "穿插公屏点名表扬与跟读小话筒提醒，稳住在场人数",
+              "isHook": false
+            },
+            {
+              "start": 1200,
+              "end": 1800,
+              "timeStr": "20:00",
+              "endStr": "30:00",
+              "title": "【SOP③ 饮食与交流场景】Cook dinner → Yummy → Speak slowly → Let's go",
+              "detail": "生活化高频句连续输出，拉高老粉满意度与停留时长",
+              "isHook": false
+            },
+            {
+              "start": 1800,
+              "end": 2310,
+              "timeStr": "30:00",
+              "endStr": "38:30",
+              "title": "【SOP③ 蓄水拉升】I feel better → Hurry up → Let me pay → After you",
+              "detail": "密集输出实用好句，把信任度和在线人数推至本场峰值",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "name": "分段3：核心18分钟导课转化（声音测试拉互动 → 6年老年大学人设）",
+          "start": 2310,
+          "end": 3426,
+          "timeRange": "38:30 – 57:06",
+          "nodes": [
+            {
+              "start": 2310,
+              "end": 2400,
+              "timeStr": "38:30",
+              "endStr": "40:00",
+              "title": "【★SOP暗钩：测试声音拉爆公屏互动★】You're so kind",
+              "detail": "讲完 You're so kind 突然问“耳机接触不良？听得到敲‘有’”，瞬间激活沉默观众！",
+              "isHook": true
+            },
+            {
+              "start": 2400,
+              "end": 2580,
+              "timeStr": "40:00",
+              "endStr": "43:00",
+              "title": "【★SOP⑤ 导课起手：老年大学6年人设 + 忘词痛点★】",
+              "detail": "分享线下老年大学学员休息10分钟回来就忘前3个词的故事，引发强烈共鸣",
+              "isHook": true
+            },
+            {
+              "start": 2580,
+              "end": 3426,
+              "timeStr": "43:00",
+              "endStr": "57:06",
+              "title": "【★SOP⑤ 完整转化闭环：领复习资料 → 进粉丝群★】",
+              "detail": "长达14分钟细讲免费复习资料领取步骤与群内保存方式，完成整场私域转化",
+              "isHook": true
+            }
+          ]
+        }
+      ],
+      "videoFile": "luna.mp4"
+    },
+    {
+      "id": "cici",
+      "name": "中老年英语Cici老师",
+      "videoCount": 8,
+      "hasStrongSop": true,
+      "sopTag": "场景扩展+转化SOP",
+      "sopLevel": "★★★★☆（强扩展）",
+      "paceShort": "1.2–1.5 分钟/句",
+      "pitchModel": "10小时回放资料→进粉丝群",
+      "highlight": "一拖五扩展 + 平台考核求关注",
+      "videoLabel": "中老年英语Cici老师_2026-12-10_12-01-10_000.mp4（43:36）",
+      "summary": "同系机构中“场景串联与词汇扩展”做得最好的一位！前10分钟直接把饮食7句+正向情绪3句成套串讲，单句能一拖五扩展（如 I want to eat 扩展饺子/牛肉/羊肉/羊肉饺子，I want to drink 扩展茶/果汁/奶茶）。末段31:28处用“抖音平台考核任务还差15个关注”拉关注，随后用“零散听记不住→送10小时视频回放+课堂资料”完成12分钟导课转化。",
+      "chapters": [
+        {
+          "id": "01",
+          "name": "分段1：饮食大场景7连击（极强“一拖五”扩展法）",
+          "start": 0,
+          "end": 456,
+          "timeRange": "00:00 – 07:36",
+          "nodes": [
+            {
+              "start": 0,
+              "end": 40,
+              "timeStr": "00:00",
+              "endStr": "00:40",
+              "title": "【SOP① 一拖五扩展示范】I want to eat",
+              "detail": "一句连带饺子/牛肉/羊肉/羊肉饺子，还科普“饺子是中国独有食物直接说jiaozi”，干货满满",
+              "isHook": false
+            },
+            {
+              "start": 40,
+              "end": 104,
+              "timeStr": "00:40",
+              "endStr": "01:44",
+              "title": "【SOP① 词根组合扩展】I want to drink",
+              "detail": "连续扩展茶/果汁/牛奶/奶茶（milk+tea=milk tea），学员极有获得感",
+              "isHook": false
+            },
+            {
+              "start": 104,
+              "end": 456,
+              "timeStr": "01:44",
+              "endStr": "07:36",
+              "title": "【SOP② 饮食主题收口】Time for lunch → Cook meals → Have a meal → Yummy → I'm full",
+              "detail": "7句话完整串起“饿了→喝水→午饭→做饭→吃饭→好吃→吃饱”，记忆效率极高",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "分段2：正向情绪夸奖 + 自我介绍/购物场景",
+          "start": 456,
+          "end": 1888,
+          "timeRange": "07:36 – 31:28",
+          "nodes": [
+            {
+              "start": 456,
+              "end": 750,
+              "timeStr": "07:36",
+              "endStr": "12:30",
+              "title": "【SOP③ 正能量三连】I'm rich → I'm lucky → I'm happy",
+              "detail": "富有、有福气、开心三连读，极其契合中老年心理喜好",
+              "isHook": false
+            },
+            {
+              "start": 750,
+              "end": 1888,
+              "timeStr": "12:30",
+              "endStr": "31:28",
+              "title": "【SOP③ 介绍/兴趣/购物】I'm a teacher → This is my daughter → Try it on",
+              "detail": "保持1.2分钟/句紧凑节奏，持续铺垫到转化高点",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "name": "分段3：12分钟核心导课转化（平台考核求关注 → 10小时回放资料）",
+          "start": 1888,
+          "end": 2616,
+          "timeRange": "31:28 – 43:36",
+          "nodes": [
+            {
+              "start": 1888,
+              "end": 1970,
+              "timeStr": "31:28",
+              "endStr": "32:50",
+              "title": "【★SOP暗钩：平台考核任务求关注★】You're wonderful",
+              "detail": "话术：“今天粉丝任务还差15个！抖音考核老师就是看关注，喜欢老师千万别吝啬！”",
+              "isHook": true
+            },
+            {
+              "start": 1970,
+              "end": 2120,
+              "timeStr": "32:50",
+              "endStr": "35:20",
+              "title": "【★SOP⑤ 导课痛点 + 10小时视频回放锚点★】",
+              "detail": "“直播间零零散散听根本记不住→免费公益分享老年大学课堂资料 + 整整10小时视频回放！”",
+              "isHook": true
+            },
+            {
+              "start": 2120,
+              "end": 2616,
+              "timeStr": "35:20",
+              "endStr": "43:36",
+              "title": "【★SOP⑤ 引导进群领取资料闭环★】",
+              "detail": "持续答疑+分批引导新粉进粉丝群保存资料，完成整场转化",
+              "isHook": true
+            }
+          ]
+        }
+      ],
+      "videoFile": "cici.mp4"
+    },
+    {
+      "id": "he",
+      "name": "中老年英语班-何老师",
+      "videoCount": 5,
+      "hasStrongSop": true,
+      "sopTag": "强求关+进群SOP",
+      "sopLevel": "★★★★☆（同系变体）",
+      "paceShort": "2.0 分钟/句",
+      "pitchModel": "巡查考核求关注→群内黑卡资料",
+      "highlight": "把求关注编成英文造句",
+      "videoLabel": "中老年英语班-何老师_2026-12-10_11-50-10_000.mp4（30:00）",
+      "summary": "同样属于该机构 SOP 体系，特色是“求关注话术极强”：在讲 I forgot 时直接以“直播间巡查说我关注数据太低，还有47位新朋友没点关注”恳请补关注，还顺手造句“You forgot（你忘记给我点关注了）”。讲到16:00（Next time）后切入长达13分钟的导课转化，并在画面直接展示“英语资料课程 已通过官方检测”群卡片。",
+      "chapters": [
+        {
+          "id": "01",
+          "name": "分段1：前段精讲 + “巡查考核”强力求关注",
+          "start": 0,
+          "end": 960,
+          "timeRange": "00:00 – 16:00",
+          "nodes": [
+            {
+              "start": 0,
+              "end": 120,
+              "timeStr": "00:00",
+              "endStr": "02:00",
+              "title": "【SOP① 热场带读】前序过渡",
+              "detail": "稳住节奏过渡到本场核心短句",
+              "isHook": false
+            },
+            {
+              "start": 120,
+              "end": 260,
+              "timeStr": "02:00",
+              "endStr": "04:20",
+              "title": "【★SOP暗钩：巡查考核求关注 + 造句融合★】I forgot",
+              "detail": "“巡查说我关注数据太低，还有47位新朋友没关注”+ 巧妙带出 You forgot（你忘点关注了）！",
+              "isHook": true
+            },
+            {
+              "start": 260,
+              "end": 960,
+              "timeStr": "04:20",
+              "endStr": "16:00",
+              "title": "【SOP② 高频短句带读】I feel better → Don't lie → Follow me → No way → Go out",
+              "detail": "每句稳控2分钟，穿插公屏点名跟读",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "分段2：14分钟核心导课转化（Next time 切入 → 展示官方群卡片）",
+          "start": 960,
+          "end": 1800,
+          "timeRange": "16:00 – 30:00",
+          "nodes": [
+            {
+              "start": 960,
+              "end": 1120,
+              "timeStr": "16:00",
+              "endStr": "18:40",
+              "title": "【SOP⑤ 导课铺垫】Next time（下一次）",
+              "detail": "用“何老师你下一次什么时候直播？”自然过渡到“学了转头就忘怎么办”",
+              "isHook": true
+            },
+            {
+              "start": 1120,
+              "end": 1750,
+              "timeStr": "18:40",
+              "endStr": "29:10",
+              "title": "【★SOP⑤ 完整导课与进群引导★】",
+              "detail": "痛点共情→免费发放300句回放与资料→一步步教点左上角加群",
+              "isHook": true
+            },
+            {
+              "start": 1750,
+              "end": 1800,
+              "timeStr": "29:10",
+              "endStr": "30:00",
+              "title": "【★SOP⑤ 实屏展示群内“官方检测”资料卡片★】",
+              "detail": "直接录屏/演示群内“英语资料课程 已通过官方检测”卡片领取流程",
+              "isHook": true
+            }
+          ]
+        }
+      ],
+      "videoFile": "he.mp4"
+    },
+    {
+      "id": "simple",
+      "name": "中老年英语就这么简单",
+      "videoCount": 11,
+      "hasStrongSop": false,
+      "badgeType": "green",
+      "sopTag": "轻转化快节奏",
+      "sopLevel": "★★★☆☆（重带读）",
+      "paceShort": "1.1 分钟/句",
+      "pitchModel": "以持续跟读为主，无长篇逼单",
+      "highlight": "正反词成对编排，节奏清爽",
+      "videoLabel": "中老年英语就这么简单_2026-12-10_12-49-13_000.mp4（58:06）",
+      "summary": "属于“轻转化、重跟读体验”的流派！没有 Amy/Luna 那种 15–20 分钟的强逼单导课，全程保持约 1.1 分钟/句的清爽节奏（1小时讲近40句），最大亮点是**句子编排极具逻辑性**（如 I am busy ↔ I am free、I am late ↔ I am ready、I am hungry ↔ I am thirsty ↔ I'm full），很适合作为纯教学节奏参考。",
+      "chapters": [
+        {
+          "id": "01",
+          "name": "分段1：正反成对高频句快节奏带读",
+          "start": 0,
+          "end": 1440,
+          "timeRange": "00:00 – 24:00",
+          "nodes": [
+            {
+              "start": 0,
+              "end": 200,
+              "timeStr": "00:00",
+              "endStr": "03:20",
+              "title": "【教学亮点：正反成对编排】I am busy → I am free → Excuse me → Come in",
+              "detail": "每句仅45-60秒，直奔词义与领读，不拖泥带水",
+              "isHook": false
+            },
+            {
+              "start": 200,
+              "end": 600,
+              "timeStr": "03:20",
+              "endStr": "10:00",
+              "title": "【连续状态句】I am late → I am ready → Let's go → Follow me → I am tired",
+              "detail": "全程配合安卓/苹果小话筒图示引导跟读",
+              "isHook": false
+            },
+            {
+              "start": 600,
+              "end": 1440,
+              "timeStr": "10:00",
+              "endStr": "24:00",
+              "title": "【饮食与感受组】I am thirsty → I am hungry → I like rice → I like noodles",
+              "detail": "成组替换学习，听课轻松无推销压力",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "分段2：中后段复盘循环与轻度互动",
+          "start": 1440,
+          "end": 3486,
+          "timeRange": "24:00 – 58:06",
+          "nodes": [
+            {
+              "start": 1440,
+              "end": 2919,
+              "timeStr": "24:00",
+              "endStr": "48:39",
+              "title": "【循环巩固带读】Nice to meet you → See you → Don't worry → I'm sorry",
+              "detail": "一轮讲完后顺滑进入第二轮巩固复习，拉高老粉完播率",
+              "isHook": false
+            },
+            {
+              "start": 2919,
+              "end": 3486,
+              "timeStr": "48:39",
+              "endStr": "58:06",
+              "title": "【后段轻度答疑与慢速巩固】Excuse me → Come in → I am ready",
+              "detail": "放慢节奏逐词巩固并口头感谢关注，无强导课环节",
+              "isHook": false
+            }
+          ]
+        }
+      ],
+      "videoFile": "simple.mp4"
+    },
+    {
+      "id": "li",
+      "name": "李老师英语速成",
+      "videoCount": 50,
+      "hasStrongSop": false,
+      "badgeType": "blue",
+      "sopTag": "高密度纯教学",
+      "sopLevel": "★★★☆☆（教学极强）",
+      "paceShort": "1.0 分钟/句",
+      "pitchModel": "无长导课，靠极高跟读密度留人",
+      "highlight": "Z-LiveEcho评论量第1 + 细抠纠音",
+      "videoLabel": "李老师英语速成_2026-12-14_17-23-44_001.mp4（60:00）",
+      "summary": "与 Amy 体系完全不同的另一极！Z-LiveEcho 中评论量断层第一（6,635条），每小时高密度讲 50–60 句（约1分钟/句），**全程没有15分钟长导课**。核心武器是：① 极细的对比纠音（如 snow vs slow、say again vs see you again）；② 高频念网名精准纠错；③ 部分场次片头插播 AI 中老年情景对话短片吸睛留人。非常适合借鉴其“纯教学控场与纠音功底”。",
+      "chapters": [
+        {
+          "id": "01",
+          "name": "分段1：高密度短句连讲 + 精准对比纠错",
+          "start": 0,
+          "end": 675,
+          "timeRange": "00:00 – 11:15",
+          "nodes": [
+            {
+              "start": 0,
+              "end": 104,
+              "timeStr": "00:00",
+              "endStr": "01:44",
+              "title": "【教学亮点：精准对比纠错】Say again → Time to sleep",
+              "detail": "边讲 Time to sleep 边精准纠正公屏学员把 Say again 误读成 See you again，专业度拉满",
+              "isHook": false
+            },
+            {
+              "start": 104,
+              "end": 344,
+              "timeStr": "01:44",
+              "endStr": "05:44",
+              "title": "【居家作息连讲】I watch TV → I'm studying → I walk every day",
+              "detail": "每句1分钟左右，逐词拆解+生活场景造句，节奏极紧凑",
+              "isHook": false
+            },
+            {
+              "start": 344,
+              "end": 675,
+              "timeStr": "05:44",
+              "endStr": "11:15",
+              "title": "【高频交流连讲】Don't be mad → I don't know → Don't give up → I agree → Come in, please",
+              "detail": "几乎无废话空档，评论区跟读刷屏极快",
+              "isHook": false
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "分段2：难词精细拆音 + 全场高频循环",
+          "start": 675,
+          "end": 3600,
+          "timeRange": "11:15 – 60:00",
+          "nodes": [
+            {
+              "start": 675,
+              "end": 865,
+              "timeStr": "11:15",
+              "endStr": "14:25",
+              "title": "【★教学亮点：易混词深拆★】Look, it's snowing（3分钟精讲）",
+              "detail": "重点区分 snow(雪) vs slow(慢)，把 snow 拆成 s + 摇头的 no + ing，零基础一听就懂！",
+              "isHook": true
+            },
+            {
+              "start": 865,
+              "end": 2100,
+              "timeStr": "14:25",
+              "endStr": "35:00",
+              "title": "【中段高频持续输出】You are pretty → You are lovely → Drink water → Be patient",
+              "detail": "持续高密度带读，单小时稳定输出 50+ 句",
+              "isHook": false
+            },
+            {
+              "start": 2100,
+              "end": 3600,
+              "timeStr": "35:00",
+              "endStr": "60:00",
+              "title": "【后段循环复习与新粉承接】",
+              "detail": "通过循环复习让后进来的新粉也能完整学到一轮核心句，全程无硬推销",
+              "isHook": false
+            }
+          ]
+        }
+      ],
+      "videoFile": "li.mp4"
+    }
+  ],
+  "takeaways": [
+    {
+      "title": "发现 1：4 位主播共用同一套成熟变现 SOP",
+      "body": "Amy、Luna、Cici、何老师高度疑似同系机构矩阵：统一采用“30–40分钟跟读铺垫 + 12–18分钟免费领300句/10小时资料进粉丝群加助理”的闭环，转化率最高、结构最稳。"
+    },
+    {
+      "title": "发现 2：四位转化派各有独门暗钩可组合",
+      "body": "把 Amy 的“7步精讲 + 敲1保活 + 40份稀缺话术”、Luna 的“宠粉红包融入造句 + 测声音激活公屏”、Cici 的“一拖五场景扩展 + 考核任务求关注”组合起来，就是顶配打法。"
+    },
+    {
+      "title": "发现 3：李老师的高密度教学值得用来留人",
+      "body": "李老师英语速成之所以评论量断层第一（6,635条），是因为她节奏紧凑、细抠易混音（snow/slow）且不硬推销。建议前半段借鉴李老师的紧凑纠音拉评论，后半段切入 Amy 的丝滑导课闭环！"
+    }
+  ]
+}
